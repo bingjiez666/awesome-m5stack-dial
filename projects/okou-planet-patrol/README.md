@@ -1,4 +1,4 @@
-# Okou Planet Patrol / 欧酷打星球小怪
+# Okou Planet Patrol
 
 A rotary arcade game for the M5Stack Dial. Use the full 240 × 240 round screen to defend an outer shield from a base that launches enemies outward.
 
@@ -7,8 +7,6 @@ A rotary arcade game for the M5Stack Dial. Use the full 240 × 240 round screen 
 1. Press the front button to start. Turn the dial to move the cannon, then press to fire.
 2. Shoot blinking enemies first. An enemy that reaches the rim costs one shield segment. Losing all three ends the round.
 3. Between waves, aim at the rotating gold weak point. It turns white when aligned. Hit it three times to win.
-
-游戏可离线运行。转动旋钮瞄准，按实体键发射。小怪突破外圈三次就失败，击中旋转的金色弱点三次就过关。
 
 ## Simulated screens
 

@@ -1,5 +1,5 @@
 {
-  "name": "Okou Planet Patrol / 欧酷打星球小怪",
+  "name": "Okou Planet Patrol",
   "description": "An original rotary arcade game for M5Stack Dial. Aim with the dial and shoot with its front button. Defend the outer shield from waves of enemies, then hit the rotating weak point three times to win. Play offline on the 240 × 240 round display.",
   "boards": ["m5stack/dial"],
   "images": [
